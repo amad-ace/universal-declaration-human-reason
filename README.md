@@ -1,14 +1,20 @@
-# Universal Declaration of Human Reason and an Open Future
-# Всеобщая декларация человеческого разума и открытого будущего
+Universal Declaration of Human Reason and an Open Future
 
-> **License:** Public Domain (CC0 1.0) — Free for distribution, translation, and adoption by all humanity.
 
-## 🌐 Choose Your Language / Выберите язык
+Всеобщая декларация человеческого разума и открытого будущего
 
-* 🇬🇧 [Read Full Declaration in English](DECLARATION_EN.md)
-* 🇷🇺 [Читать полную Декларацию на русском](DECLARATION_RU.md)
+License: Public Domain (CC0 1.0) — Free for distribution, translation, and adoption by all humanity.
 
-## ✍️ How to Support / Как поддержать Декларацию
+🌐 Official UN Languages / Официальные языки ООН
 
-1. Click **Star (⭐)** in the top right corner of this repository to show your support.
-2. Share the link to this document in your community or translate it into your native language via a Pull Request.
+• 🇬🇧 English — Universal Declaration of Human Reason
+• 🇷🇺 Русский — Всеобщая декларация человеческого разума
+• 🇪🇸 Español — Declaración Universal de la Razón Humana
+• 🇫🇷 Français — Déclaration Universelle de la Raison Humaine
+• 🇨🇳 中文 — 人类理性与开放未来世界宣言
+• 🇸🇦 العربية — الإعلان العالمي للعقل البشري
+
+✍️ How to Support / Как поддержать Декларацию
+
+1. Click Star (⭐) in the top right corner of this repository to show your support.
+2. Share the link to this document in your community or propose additional translations via a Pull Request.
